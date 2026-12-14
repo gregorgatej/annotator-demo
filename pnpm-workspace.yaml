@@ -1,0 +1,10 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+
+# Dependencies allowed to run install-time build scripts (pnpm >= 10).
+allowBuilds:
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - prettier@3.10.3
