@@ -4,7 +4,8 @@ Status values: `todo` · `in-progress` · `in-review` · `merged` · `blocked`. 
 
 | WO | Title | Depends on | Status |
 |---|---|---|---|
-| WO-001 | Monorepo scaffold, core schemas, i18n helper, CI | none | todo |
+| WO-001 | Monorepo scaffold, core schemas, i18n helper, CI | none | merged |
+| WO-001b | Land CI, move constitution/docs to repo root, update handoff | WO-001 | in-review |
 | WO-002 | Viewer: viewport, renderer, local image, pan/zoom, Playwright smoke | WO-001 | todo |
 | WO-003 | Core commands, undo/redo, hit testing, editor store | WO-001 | todo |
 | WO-004 | Drawing and editing tools on canvas | WO-002, WO-003 | todo |
