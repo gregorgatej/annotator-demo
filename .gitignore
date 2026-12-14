@@ -223,3 +223,6 @@ __marimo__/
 .streamlit/secrets.toml
 node_modules/
 *.tsbuildinfo
+
+# Windows download artifacts
+*:Zone.Identifier
